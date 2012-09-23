@@ -10,7 +10,7 @@ Standard and MultiCore versions are included.
 * [MultiCore Version](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/AS3/Utility_AS3_StateMachine/asdoc-multicore/&desc=PureMVC%20MultiCore%20Docs%20AS3%20Utility:%20State%20Machine)
 
 ## Status
-Production - [Version 1.0](https://github.com/PureMVC/puremvc-as3-util-statemachine/blob/master/version.txt)
+Production - [Version 1.2](https://github.com/PureMVC/puremvc-as3-util-statemachine/blob/master/version.txt)
 
 ## Demos Using This Utility
 * [Stopwatch](https://github.com/PureMVC/puremvc-as3-demo-flex-stopwatch/wiki)
