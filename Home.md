@@ -4,6 +4,7 @@ This utility provides a simple yet effective Finite State Machine implementation
 Standard and MultiCore versions are included.
 
 * [Discussion](http://forums.puremvc.org/index.php?topic=859)
+* [State Machine Overview Presentation](http://puremvc.tv/#P003/)
 
 ## API Docs
 * [Standard Version](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/AS3/Utility_AS3_StateMachine/asdoc-standard/&desc=PureMVC%20Standard%20Docs%20AS3%20Utility:%20State%20Machine)
