@@ -49,18 +49,18 @@ Production - [Version 1.2](https://github.com/PureMVC/puremvc-as3-util-statemach
   * Also included in this release is useful class that allows you to define your FSM in an XML format, and pass it to the FSMInjector where it will be parsed, and a fully populated StateMachine instance will be created and registered via your Facade. 
 * The FSMInjector extends Notifier to give it a reference to the Facade for injecting the completed StateMachine.
 * The XML format for the FSM Injector is simple. For instance here is the FSM for a door:
->     <fsm initial="CLOSED">
-> 		<state name="OPENED" entering="openingNote" exiting="aboutToCloseNote">
-> 			<transition action="CLOSE" target="CLOSED"/>
-> 		</state>
-> 		<state name="CLOSED" entering="closingNote">
-> 			<transition action="OPEN" target="OPENED"/>
-> 			<transition action="LOCK" target="UNLOCKED"/>
-> 		</state>
-> 		<state name="LOCKED" entering="lockingNote">
-> 			<transition action="UNLOCK" target="CLOSED"/>
-> 		</state>
-> 	</fsm>
+     \<fsm initial="CLOSED"\>
+ 		\<state name="OPENED" entering="openingNote" exiting="aboutToCloseNote"\>
+ 			\<transition action="CLOSE" target="CLOSED"/\>
+ 		\</state\>
+ 		\<state name="CLOSED" entering="closingNote"\>
+ 			\<transition action="OPEN" target="OPENED"/\>
+ 			\<transition action="LOCK" target="UNLOCKED"/\>
+ 		\</state\>
+ 		\<state name="LOCKED" entering="lockingNote"\>
+ 			\<transition action="UNLOCK" target="CLOSED"/\>
+ 		\</state\>
+ 	\</fsm\>
 
 * The above FSM defines three discrete states OPENED, CLOSED and LOCKED. 
 * The actions OPEN, CLOSE and LOCK are used to trigger state transitions. 
