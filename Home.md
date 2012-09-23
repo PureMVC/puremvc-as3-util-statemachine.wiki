@@ -50,7 +50,7 @@ Production - [Version 1.2](https://github.com/PureMVC/puremvc-as3-util-statemach
 * The FSMInjector extends Notifier to give it a reference to the Facade for injecting the completed StateMachine.
 * The XML format for the FSM Injector is simple. For instance here is the FSM for a door:
 
->      \<fsm initial="CLOSED"\>
+>      <fsm initial="CLOSED">
 >  		\<state name="OPENED" entering="openingNote" exiting="aboutToCloseNote"\>
 >  			\<transition action="CLOSE" target="CLOSED"/\>
 >  		\</state\>
