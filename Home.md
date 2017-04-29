@@ -15,6 +15,7 @@ Production - [Version 1.2](https://github.com/PureMVC/puremvc-as3-util-statemach
 
 ## Demos Using This Utility
 * [Stopwatch](https://github.com/PureMVC/puremvc-as3-demo-flex-stopwatch/wiki)
+* [Dungeon Joe](https://github.com/cliffhall/DungeonJoe)
 
 ## Platforms / Technologies
 * [ActionScript 3](http://en.wikipedia.org/wiki/ActionScript)
